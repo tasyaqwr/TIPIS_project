@@ -1,0 +1,140 @@
+{
+  "price_categories": [
+    "Luxury",
+    "Supercar",
+    "Mid-Range",
+    "Hypercar",
+    "Budget"
+  ],
+  "perf_categories": [
+    "Sport",
+    "High Performance",
+    "Performance",
+    "Extreme Performance",
+    "Standard"
+  ],
+  "brands": [
+    "Porsche",
+    "Lamborghini",
+    "Ferrari",
+    "Audi",
+    "McLaren",
+    "BMW",
+    "Mercedes-Benz",
+    "Chevrolet",
+    "Ford",
+    "Nissan",
+    "Aston Martin",
+    "Bugatti",
+    "Dodge",
+    "Jaguar",
+    "Koenigsegg",
+    "Lexus",
+    "Lotus",
+    "Maserati",
+    "Alfa Romeo",
+    "Ariel",
+    "Bentley",
+    "Mercedes-AMG",
+    "Pagani",
+    "Polestar",
+    "Rimac",
+    "Acura",
+    "Mazda",
+    "Rolls-Royce",
+    "Tesla",
+    "Toyota",
+    "W Motors",
+    "Shelby",
+    "TVR",
+    "Subaru",
+    "Pininfarina",
+    "Kia",
+    "Alpine",
+    "Ultima"
+  ],
+  "features": [
+    "Year",
+    "Engine Size (L)",
+    "Horsepower",
+    "Torque (lb-ft)",
+    "0-60 MPH Time (seconds)",
+    "Car_Make_Encoded"
+  ],
+  "best_price_model": "Decision Tree",
+  "best_perf_model": "Gradient Boosting",
+  "price_results": [
+    {
+      "Model": "Decision Tree",
+      "Accuracy": 0.9405940594059405,
+      "F1-Score": 0.9406463671641542,
+      "CV Mean": 0.9329192546583851,
+      "CV Std": 0.021299910806810242
+    },
+    {
+      "Model": "Gradient Boosting",
+      "Accuracy": 0.9356435643564357,
+      "F1-Score": 0.9358272678343821,
+      "CV Mean": 0.9403726708074533,
+      "CV Std": 0.02026025643515539
+    },
+    {
+      "Model": "Random Forest",
+      "Accuracy": 0.9356435643564357,
+      "F1-Score": 0.9357359613249655,
+      "CV Mean": 0.9416149068322982,
+      "CV Std": 0.012789602659611205
+    },
+    {
+      "Model": "SVM",
+      "Accuracy": 0.7871287128712872,
+      "F1-Score": 0.7883680582419961,
+      "CV Mean": 0.7863354037267081,
+      "CV Std": 0.021008117422717708
+    },
+    {
+      "Model": "Logistic Regression",
+      "Accuracy": 0.5594059405940595,
+      "F1-Score": 0.5529054677888916,
+      "CV Mean": 0.5664596273291924,
+      "CV Std": 0.03544184501288722
+    }
+  ],
+  "perf_results": [
+    {
+      "Model": "Gradient Boosting",
+      "Accuracy": 1.0,
+      "F1-Score": 1.0,
+      "CV Mean": 0.9975155279503106,
+      "CV Std": 0.0030428444009728975
+    },
+    {
+      "Model": "Random Forest",
+      "Accuracy": 0.995049504950495,
+      "F1-Score": 0.9951088030763149,
+      "CV Mean": 0.9875776397515527,
+      "CV Std": 0.008783935170019241
+    },
+    {
+      "Model": "Decision Tree",
+      "Accuracy": 0.995049504950495,
+      "F1-Score": 0.9951088030763149,
+      "CV Mean": 0.9962732919254659,
+      "CV Std": 0.0030428444009728975
+    },
+    {
+      "Model": "SVM",
+      "Accuracy": 0.9752475247524752,
+      "F1-Score": 0.9753172455209961,
+      "CV Mean": 0.9093167701863354,
+      "CV Std": 0.03058020776420167
+    },
+    {
+      "Model": "Logistic Regression",
+      "Accuracy": 0.9158415841584159,
+      "F1-Score": 0.9153010063335885,
+      "CV Mean": 0.870807453416149,
+      "CV Std": 0.04292460259172921
+    }
+  ]
+}
